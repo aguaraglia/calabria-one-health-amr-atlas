@@ -342,6 +342,24 @@
   "doi_verified": "si (Crossref 0.98)"
  },
  {
+  "pmid": "43170033",
+  "doi": "10.1016/j.onehlt.2026.101688",
+  "year": "2026",
+  "first_author": "Gioffrè",
+  "title": "Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildlife interface in southern Italy.",
+  "sector": "veterinaria_amr",
+  "scale": "regione",
+  "place": "Calabria, 20 allevamenti suini in quattro delle cinque province (LA-MRSA ST398, Salmonella, E. coli ESBL e colistina da suini, addetti e cinghiali)",
+  "province": "(regione)",
+  "facility": "",
+  "geo_key": "reg",
+  "decision": "include",
+  "reason": "Testo integrale CC BY: studio trasversale in Calabria su 20 allevamenti suini, addetti e cinghiali. Gli allevamenti sono in quattro delle cinque province (Catanzaro 7, Reggio Calabria 5, Cosenza 5, Crotone 3); allevamenti non nominati, nessuno geocodificato. Scala regionale: non è una prevalenza regionale.",
+  "fulltext_check": "Testo integrale letto (PMC open access via NCBI efetch, PMC13854691); frammenti geografici estratti con georx.GEO.",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref 0.98)"
+ },
+ {
   "pmid": "20401533",
   "doi": "10.1007/s11259-010-9358-5",
   "year": "2010",
