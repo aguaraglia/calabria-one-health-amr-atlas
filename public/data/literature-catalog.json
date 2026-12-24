@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "calabria_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento territoriale esplicito alla Calabria (provincia, comune o struttura nominata, o regione intera). Gli studi dell'IZS del Mezzogiorno (Portici, competente per Campania e Calabria) e gli altri studi multiregionali entrano solo se la quota calabrese è separata (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi gli studi di sola resistenza antifungina e antivirale, di efficacia terapeutica, diagnostici e in vitro. Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata e aggiornata il 2026-12-20: studi regionali o locali con collegamento territoriale esplicito alla Calabria (provincia, comune o struttura nominata, o regione intera). Gli studi dell'IZS del Mezzogiorno (Portici, competente per Campania e Calabria) e gli altri studi multiregionali entrano solo se la quota calabrese è separata (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi gli studi di sola resistenza antifungina e antivirale, di efficacia terapeutica, diagnostici e in vitro. Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
   "records": [
     {
       "id": "pubmed_41827101",
@@ -38,6 +38,18 @@
       "pmid": "42609543",
       "doi": "10.1155/ijm/9978007",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42609543/"
+    },
+    {
+      "id": "pubmed_43170033",
+      "year": 2026,
+      "title": "Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildlife interface in southern Italy.",
+      "authors": "Gioffrè A et al.",
+      "journal": "One Health",
+      "scope": "veterinary_amr",
+      "geographic_link": "Calabria, 20 allevamenti suini in quattro delle cinque province (LA-MRSA ST398, Salmonella, E. coli ESBL e colistina da suini, addetti e cinghiali). Scala: regione. Luogo verificato sul testo integrale.",
+      "pmid": "43170033",
+      "doi": "10.1016/j.onehlt.2026.101688",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170033/"
     },
     {
       "id": "pubmed_39949587",
