@@ -2855,6 +2855,168 @@
    "sortpubdate": "2026/08/16 00:00",
    "sortfirstauthor": "Mancuso G",
    "vernaculartitle": ""
+  },
+  "43170033": {
+   "uid": "43170033",
+   "pubdate": "2026 Dec",
+   "epubdate": "2026 Dec 3",
+   "source": "One Health",
+   "authors": [
+    {
+     "name": "Gioffrè A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ciccone I",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Montesanti IER",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Chiominto A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Aiello R",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Casalinuovo F",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ioele S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Fenga C",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Visca P",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Paba E",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Visaggio D",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Visaggio D",
+   "title": "Zoonotic pathogens and antimicrobial resistance across the livestock-human-wildlife interface in southern Italy.",
+   "sorttitle": "zoonotic pathogens and antimicrobial resistance across the livestock human wildlife interface in southern italy",
+   "volume": "23",
+   "issue": "",
+   "pages": "101688",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101660501",
+   "issn": "2352-7714",
+   "essn": "2352-7714",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed",
+   "pubstatus": "258",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "43170033"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC13854691"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC13854691;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/j.onehlt.2026.101688"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S2352-7714(26)00372-1"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2026/04/24 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2026/11/30 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2026/12/01 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2026/12/11 11:30"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/12/11 11:29"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/12/11 06:31"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2026/12/03 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 83,
+   "fulljournalname": "One health (Amsterdam, Netherlands)",
+   "elocationid": "doi: 10.1016/j.onehlt.2026.101688",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/12/03 00:00",
+   "sortfirstauthor": "Gioffrè A",
+   "vernaculartitle": ""
   }
  }
 }

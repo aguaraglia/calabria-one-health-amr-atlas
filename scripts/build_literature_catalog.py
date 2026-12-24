@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build public/data/literature-catalog.json for the Calabria edition.
 
-Input: raw/curation/rows.json (curated decisions, 2026-11-20) and
+Input: raw/curation/rows.json (curated decisions, 2026-12-20) and
 raw/esummary_included.json (PubMed esummary for author initials and journal).
 Only rows with decision == "include" enter the catalog.
 """
@@ -38,7 +38,7 @@ for r in rows:
         "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"})
 records.sort(key=lambda x: (-x["year"], x["id"]))
 out = {"schema_version": "1.0", "edition": "calabria_amr_atlas",
-       "selection_note": ("Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento territoriale esplicito alla Calabria (provincia, comune o struttura nominata, o regione intera). Gli studi dell'IZS del Mezzogiorno (Portici, competente per Campania e Calabria) e gli altri studi multiregionali entrano solo se la quota calabrese è separata (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi gli studi di sola resistenza antifungina e antivirale, di efficacia terapeutica, diagnostici e in vitro. Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali."),
+       "selection_note": ("Selezione curata e aggiornata il 2026-12-20: studi regionali o locali con collegamento territoriale esplicito alla Calabria (provincia, comune o struttura nominata, o regione intera). Gli studi dell'IZS del Mezzogiorno (Portici, competente per Campania e Calabria) e gli altri studi multiregionali entrano solo se la quota calabrese è separata (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi gli studi di sola resistenza antifungina e antivirale, di efficacia terapeutica, diagnostici e in vitro. Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 print(len(records))

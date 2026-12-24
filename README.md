@@ -7,8 +7,8 @@ base dell'edizione Campania.
 
 La letteratura pubblicata con collegamento territoriale esplicito alla Calabria
 è concentrata su Catanzaro (AOU R. Dulbecco e Università Magna Graecia) e sulla
-regione intera. Ne restano 19 inclusi (20 novembre 2026): nessuno di struttura
-georiferita, 6 di comune, 3 di provincia e 10 a scala regionale.
+regione intera. Ne restano 20 inclusi (20 dicembre 2026): nessuno di struttura
+georiferita, 6 di comune, 3 di provincia e 11 a scala regionale.
 
 Nessuna struttura è un punto. Il presidio Mater Domini dell'AOU R. Dulbecco
 (2 studi) non ha un oggetto ospedaliero su OSM Nominatim (16 richieste,
@@ -21,12 +21,13 @@ sulla provincia.
 Catanzaro ha 6 studi. Uno studio copre i comuni di Catanzaro e Cosenza.
 Cosenza ha 1 studio (provincia, salumi e formaggi). Reggio Calabria ha 1 studio
 (Parco dell'Aspromonte, Città metropolitana). Crotone e Vibo Valentia non hanno
-studi con luogo provinciale esplicito. Dieci studi a scala regionale usano il
-contorno della regione: 6 umani sul layer di contorno e 4 veterinari sul layer
+studi con luogo provinciale esplicito. Undici studi a scala regionale usano il
+contorno della regione: 6 umani sul layer di contorno e 5 veterinari sul layer
 veterinario.
 
-Per settore: 11 AMR clinica, 2 stewardship, 4 veterinaria (MRSA/LA-MRSA su
-allevamenti suini e ovini), 1 fauna selvatica, 1 alimentare, 0 ambientale.
+Per settore: 11 AMR clinica, 2 stewardship, 5 veterinaria (allevamenti suini e
+ovini, incluso uno studio sull'interfaccia suini, addetti e cinghiali), 1 fauna
+selvatica, 1 alimentare, 0 ambientale.
 
 L'IZS del Mezzogiorno copre Campania e Calabria: sono inclusi solo gli studi
 che separano i dati calabresi.
@@ -42,7 +43,7 @@ Sei layer (AMR umana, veterinaria, alimentare, ambientale, fauna selvatica,
 contorno regionale):
 
 - AMR umana: 3 elementi, 7 studi (comune di Catanzaro; comuni di Catanzaro e Cosenza; provincia di Catanzaro);
-- AMR veterinaria: 1 elemento (regione), 4 studi;
+- AMR veterinaria: 1 elemento (regione), 5 studi;
 - AMR alimentare: 1 elemento (provincia di Cosenza), 1 studio;
 - AMR ambientale: vuoto (0 elementi);
 - AMR nella fauna selvatica: 1 elemento (Città metropolitana di Reggio Calabria), 1 studio;
@@ -59,7 +60,7 @@ ospedaliere, ARPACAL, il catalogo open data dell'IZSM e il PDF OsMed sono
 esclusi: vedi `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (19).
+`public/data/literature-catalog.json` (20).
 
 ## Pagine
 
